@@ -57,7 +57,7 @@ This project demonstrates practical network reconnaissance and vulnerability ass
 ---
 
 ## 📁 Project Files
-- Full Report: `Nmap_Network_Scanning_Vulnerability_Assessment_Report.pdf`
+- Full Report: Nmap_Network_Scanning_Vulnerability_Assessment_Report.pdf
 
 
 ---
